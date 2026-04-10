@@ -1,0 +1,3 @@
+repository "First/Plinko (Team)@1375887230190@cloud"
+  path "/"
+    smartbranch "/main/MoiToi_Sun"
